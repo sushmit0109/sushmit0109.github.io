@@ -36,7 +36,6 @@ Professional experience
 * Policy Analyst, Ministry of Posts, Telecommunications and Information Technology | Coordinator, ICT Division Adviser’s Office — Dhaka, Bangladesh
   * 2024 – Feb 2025
   * Led and contributed to drafting national legal instruments including the Cyber Safety Law 2026, Personal Data Protection Law 2025, National Data Governance Law 2026, and Postal Service Law 2026.
-  * Restructured a USD 24M government AI project titled ‘Enhancement of Bangla Language in ICT’ and designed the project to accommodate native multimodal LLM, speech recognition support for major dialects and indigenous languages, and native GPU cloud infrastructure.
   * Supported whole-of-government digital transformation initiatives (Land, BRTA, NBR, Commerce, Expatriates Welfare, Environment) by coordinating cross-agency planning and aligning operational delivery with governance and risk considerations.
   * Spearheaded design and development coordination for police digital solutions including online and on-call General Diary via 333 Hotline IVR, online and on-call FIR, Incident Tracking System, and Joint Command Centre communication app.
   * Conducted organization-wide information security assessments covering hardware, software, data assets, and operational processes using CIA-based risk analysis.

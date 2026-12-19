@@ -31,10 +31,6 @@ I am a policy technologist and data scientist working on digital governance, cyb
     <span class="entry-meta">Contributed to governance, data management, risk classification and regulatory sandbox frameworks.</span>
   </li>
   <li>
-    <span class="entry-title">USD 24M government AI project</span>
-    <span class="entry-meta">Restructured the project around native multimodal LLMs, dialect-aware speech recognition, indigenous language coverage and local GPU cloud.</span>
-  </li>
-  <li>
     <span class="entry-title">Information security assessments</span>
     <span class="entry-meta">Delivered assessments, improvement plans and implementation roadmaps for UNDP and Bangladesh government platforms.</span>
   </li>

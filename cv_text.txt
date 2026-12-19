@@ -59,8 +59,6 @@ Policy Analyst, Ministry of Posts Telecom and IT | Coordinator, ICT Division Adv
 National Data Governance & Interoperability Authority (NDGIA) Ordinance 2025, Postal Service Ordinance 2025, Bangladesh Telecommunication
 Ordinance 2025 conducted comparative analysis of laws and standards of other countries, and synthesized multi‑stakeholder inputs into im‑
 plementable legal controls and institutional mechanisms.
-• re‑structured 24M USD Government AI project titled ’Enhancement of Bangla Language in ICT’ and designed project to accommodate native
-multimodal LLM, speech recognition support for major dialects and indigenous languages, native GPU cloud and performed feasibility study
 • Supported whole‑of‑government digital transformation initiatives (e.g., Land, BRTA, NBR, Commerce, Expatriates Welfare, Environment) by
 coordinating cross‑agency planning and aligning operational delivery with governance and risk considerations.
 • Spearheaded design and development coordination for police digital solutions (Online & On‑Call General Diary via 333 Hotline IVR; Online &
