@@ -25,6 +25,10 @@ Core competencies
 
 Professional experience
 ======
+* Founder and Board Member, Stratafield — Tallinn, Estonia
+  * Present
+  * Founded and sit on the board of an Estonia-registered policy and engineering firm ([stratafield.eu](https://stratafield.eu)) that drafts legislation, designs institutions and builds systems for governments, regulators, development partners and regulated industries.
+
 * Executive Director, Institute of Policy Dynamics — Dhaka, Bangladesh
   * Apr 2026 – Present
   * Leading the Institute of Policy Dynamics ([ipd.bd](https://www.ipd.bd)) as Executive Director, overseeing research, policy engagement, and institutional operations.
