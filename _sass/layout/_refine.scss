@@ -98,3 +98,4 @@ h1, .page__title { font-size: 2.1em; line-height: 1.15; margin-bottom: 0.4em; }
 .press-list { list-style: none; margin: 0; padding: 0; li { margin: 0; padding: 0.9rem 0; border-bottom: 1px solid var(--global-border-color); } li:last-child { border-bottom: 0; } }
 .press-list a { font-family: $display-serif; font-size: 1.08rem; font-weight: 600; text-decoration: none; &:hover { text-decoration: underline; } }
 .press-list .entry-meta { display: block; color: var(--global-text-color-light); font-size: 0.88rem; margin-top: 0.15rem; }
+.press-list .entry-desc { display: block; margin-top: 0.2rem; font-size: 0.95rem; }
