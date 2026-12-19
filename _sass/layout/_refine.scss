@@ -1,0 +1,100 @@
+/* ==========================================================================
+   REFINEMENTS: typography, rhythm and restraint for a professional profile
+   ========================================================================== */
+
+$display-serif: "Source Serif 4", "Source Serif Pro", Charter, "Iowan Old Style", Georgia, "Times New Roman", serif;
+
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+body { line-height: 1.65; padding-bottom: 0; }
+
+/* Headings: quiet serif, modest weight, tight tracking */
+h1, h2, h3, h4 {
+  font-family: $display-serif;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  color: var(--global-text-color);
+}
+h1, .page__title { font-size: 2.1em; line-height: 1.15; margin-bottom: 0.4em; }
+.page__content h1, .archive h1:not(.page__title), .page__content h2, .archive h2 {
+  font-size: 1.4em;
+  margin: 2.2em 0 0.8em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--global-border-color);
+}
+.page__content h3, .archive h3 { font-size: 1.1em; margin: 1.6em 0 0.3em; line-height: 1.35; }
+
+/* Readable measure; stops text running the full width of a wide screen */
+.archive > *, .page__content > * { max-width: 48rem; }
+
+/* Links: calm colour, thin underline */
+.page__content a, .archive a {
+  color: var(--global-link-color);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--global-link-color) 40%, transparent);
+  &:hover { text-decoration-color: currentColor; }
+}
+.page__content h3 a, .archive h3 a { text-decoration: none; &:hover { text-decoration: underline; } }
+
+/* Masthead */
+.masthead { box-shadow: none; }
+.masthead__inner-wrap { font-family: $sans-serif; font-size: 0.95rem; }
+.masthead__menu-item--lg { font-family: $display-serif; font-size: 1.1rem; font-weight: 600; letter-spacing: 0; }
+.masthead__menu-item a { color: var(--global-text-color-light); font-weight: 500; &:hover { color: var(--global-text-color); } }
+.masthead__menu-item--lg a, .masthead__menu-item.selected a { color: var(--global-text-color); }
+.masthead__menu-item.selected a { font-weight: 600; border-bottom: 2px solid var(--global-base-color); }
+
+/* Sidebar profile */
+.author__avatar img { max-width: 160px; aspect-ratio: 1; object-fit: cover; padding: 0; border: 1px solid var(--global-border-color); }
+.sidebar .author__name { font-family: $display-serif; font-size: 1.15rem; margin: 0.9em 0 0.3em; }
+.sidebar .author__bio { color: var(--global-text-color-light); font-size: 0.85rem; line-height: 1.5; margin: 0 0 1em; }
+.author__urls { li, a { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; } li { padding: 0.15em 0; line-height: 1.4; } }
+.author__urls a { color: var(--global-text-color-light); text-decoration: none; &:hover { color: var(--global-link-color); } }
+.author__urls i, .author__urls .svg-inline--fa { color: var(--global-text-color-light) !important; }
+
+/* Buttons */
+.btn, .btn--primary {
+  background: var(--global-base-color); color: #fff !important; border: 0; border-radius: 3px;
+  font-family: $sans-serif; font-weight: 500; text-decoration: none !important;
+  &:hover { background: var(--global-link-color); }
+}
+
+/* Footer: neutral, compact */
+.page__footer { margin-top: 4rem; border-top: 1px solid var(--global-border-color); footer { padding-top: 0.6rem; } }
+.page__footer-follow li { text-transform: none; font-size: 0.85rem; }
+.page__footer-follow a { font-weight: 500; }
+.page__footer-copyright { font-size: 0.8rem; }
+.page__footer a { text-decoration: none; }
+
+/* Home page header */
+.profile-header { margin-bottom: 2rem; }
+.profile-header h1 { margin-bottom: 0.15em; }
+.profile-header .role { font-size: 1.1rem; color: var(--global-text-color-light); margin: 0 0 1.2em; }
+.profile-header .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.2em; }
+.btn--ghost { background: transparent !important; color: var(--global-text-color) !important; border: 1px solid var(--global-dark-border-color) !important; &:hover { border-color: var(--global-text-color) !important; background: transparent !important; } }
+
+/* Selected-work entries and generic entry lists */
+.entry-list { list-style: none; margin: 0; padding: 0; li { margin: 0; padding: 1rem 0; border-bottom: 1px solid var(--global-border-color); } li:last-child { border-bottom: 0; } }
+.entry-list .entry-title { display: block; font-weight: 600; }
+.entry-list .entry-meta { display: block; color: var(--global-text-color-light); font-size: 0.9rem; margin-top: 0.15rem; }
+
+.areas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.9rem 2rem; }
+.areas li { margin: 0; padding-left: 0; }
+.areas strong { display: block; font-weight: 600; }
+.areas span { color: var(--global-text-color-light); font-size: 0.92rem; }
+
+/* Publications */
+.pub-stats { color: var(--global-text-color-light); font-size: 0.95rem; margin: 0 0 1.5rem; }
+.pub-stats strong { color: var(--global-text-color); font-weight: 600; }
+.pub-list { list-style: none; margin: 0; padding: 0; }
+.pub-list li { margin: 0 0 1.1rem; padding: 0; line-height: 1.5; }
+.pub-title { display: block; font-weight: 600; }
+.pub-authors { display: block; color: var(--global-text-color-light); font-size: 0.92rem; }
+.pub-venue { display: block; font-size: 0.92rem; font-style: italic; color: var(--global-text-color-light); }
+
+/* Dated item lists (op-eds) */
+.press-list { list-style: none; margin: 0; padding: 0; li { margin: 0; padding: 0.9rem 0; border-bottom: 1px solid var(--global-border-color); } li:last-child { border-bottom: 0; } }
+.press-list a { font-family: $display-serif; font-size: 1.08rem; font-weight: 600; text-decoration: none; &:hover { text-decoration: underline; } }
+.press-list .entry-meta { display: block; color: var(--global-text-color-light); font-size: 0.88rem; margin-top: 0.15rem; }

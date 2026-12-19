@@ -2,22 +2,22 @@
    SUNRISE THEME - LIGHT VERSION
    ========================================================================== */
 /* Color codes used for the theme */
-$primary-color              : #fc3a52;
+$primary-color              : #1f3a5f;
 $dark-primary-color         : mix(#000, $primary-color, 40%);
 $darker-primary-color       : mix(#000, $primary-color, 60%);
 $light-primary-color        : mix(#fff, $primary-color, 50%);
 $lighter-primary-color      : mix(#fff, $primary-color, 90%);
-$background                 : #e8d5b7;
-$background-light           : mix(#fff, $background, 20%);
+$background                 : #ffffff;
+$background-light           : #f5f6f8;
 $background-lighter        : #ffffff;
-$text                      : #000000;
-$text-muted                : #0e2431;
-$link                      : mix(#000, $primary-color, 10%);
+$text                      : #1b2430;
+$text-muted                : #566170;
+$link                      : #1d4e89;
 $link-dark                 : mix(#000, $link, 25%);
 $link-light                : mix(#fff, $link, 25%);
-$footer                    : #f9b248;
-$border                    : mix(#000, $background, 20%);
-$border-dark               : mix(#000, $background, 30%);
+$footer                    : #f5f6f8;
+$border                    : #e2e5ea;
+$border-dark               : #cbd0d8;
 
 /* Color codes used for the site */
 $danger-color               : #cc6666;

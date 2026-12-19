@@ -9,9 +9,9 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "sunrise" # The available theme options are "default", "air", "sunrise", "mint", "dirt" and "contrast"; dark mode will use sunrise-dark when available
-title                    : "Sushmit Asif"
+title                    : "Asif Shahriyar Sushmit"
 title_separator          : "-"
-name                     : &name "Sushmit Asif"
+name                     : &name "Asif Shahriyar Sushmit"
 description              : &description "Policy technologist and data scientist with extensive experience in Bangladesh’s digital transformation ecosystem, including cybersecurity, data governance, AI policy, and public-sector technology oversight."
 url                      : https://sushmit.org # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
@@ -24,9 +24,9 @@ repository               : "sushmit0109/sushmit0109.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Sushmit Asif"
+  name             : "Asif Shahriyar Sushmit"
   pronouns         : 
-  bio              : "Policy technologist and data scientist with extensive experience in digital governance, cybersecurity, data governance, and AI policy for Bangladesh’s public sector."
+  bio              : "Policy technologist and data scientist working on digital governance, cybersecurity and AI policy."
   location         : "Dhaka, Bangladesh"
   employer         : "Executive Director, Institute of Policy Dynamics"
   uri              : "https://www.ipd.bd"
@@ -54,7 +54,7 @@ author:
   codepen          : # Username
   dribbble         : # Username
   github           : "sushmit0109"
-  kaggle           : "sushmit0109"# Username  
+  kaggle           : # Username
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
@@ -66,9 +66,8 @@ author:
   goodreads        : # Username
   google_plus      : # Username
   keybase          : # Username
-  instagram        : "sushmit0109"# Username
+  instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
